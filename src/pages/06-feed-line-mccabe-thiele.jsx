@@ -27,7 +27,7 @@ export const meta = {
     'Autumn 2022, Q2b: reboiler stage subtracted before computing column height (height itself on pages 14 and 17).',
   ],
   buildsOn: ['03-vle-diagrams-azeotropes', '05-column-balances-operating-lines'],
-  usedIn: ['07-nmin-rmin-limiting-conditions', '14-column-height-pressure-drop', '17-plate-murphree-efficiency'],
+  usedIn: ['07-nmin-rmin-limiting-conditions', '12-trays-vs-packing', '14-column-height-pressure-drop', '17-plate-murphree-efficiency'],
   sources: [
     `[${W2}, p. 29–39]`,
     `[${FS}, p. 2, eq. 11–14]`,
