@@ -22,7 +22,7 @@ export const meta = {
     'Autumn 2022, Q4c: minimum benzene flow (3.5 kg/h) and the extract composition at that flow (65/16/19 wt %).',
     'Practice exam 1, Ex. 4c: extract composition E₁ (45 wt % solute) from the line R₂–M in a two-stage counter-current system (page 19).',
   ],
-  buildsOn: ['10-multistage-absorption-stripping', '11-kremser-minimum-absorbent-flow', '19-ternary-diagrams', '20-extraction-stage-schemes'],
+  buildsOn: ['07-nmin-rmin-limiting-conditions', '10-multistage-absorption-stripping', '11-kremser-minimum-absorbent-flow', '18-lle-principles-solvent-equipment', '19-ternary-diagrams', '20-extraction-stage-schemes'],
   usedIn: [],
   sources: [`[${W6}, p. 27–39]`, `[${FS}, p. 6, eq. 59–62]`, `[${E6E}, Problem 1c, 2c]`, `[${E6}, P1c, P2c (scanned pages)]`, `[${PX2}, Q4c]`, `[${PX}, Ex. 4c]`],
   questions: [
