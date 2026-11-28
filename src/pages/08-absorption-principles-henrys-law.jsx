@@ -22,7 +22,7 @@ export const meta = {
     'Practice exam 1, Ex. 3: gives y = 0.35x directly, so no Henry step. The equilibrium is used in Kremser (page 11).',
   ],
   buildsOn: ['02-vapor-pressure-raoult-dalton'],
-  usedIn: ['09-absorption-equilibrium-stage-mole-ratios', '10-multistage-absorption-stripping', '11-kremser-minimum-absorbent-flow'],
+  usedIn: ['09-absorption-equilibrium-stage-mole-ratios', '10-multistage-absorption-stripping', '11-kremser-minimum-absorbent-flow', '15-film-model-mass-transfer'],
   sources: [
     `[${W3}, p. 2–10, 23]`,
     `[${FS}, p. 2, eq. 15–16; p. 8, eq. 78; p. 11, Table 2]`,
