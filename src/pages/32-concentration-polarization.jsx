@@ -14,7 +14,7 @@ export const meta = {
   topic: 'membranes',
   examWeight: { level: 'medium', note: 'Effect of a permeate-side boundary-layer resistance on interface concentrations and flux in Autumn 2022 Q7c (3 pts)' },
   examTasks: ['Autumn 2022, Q7c: effect of a product-side boundary-layer resistance on the membrane interface concentrations and the solute flux.'],
-  buildsOn: ['15-film-model-mass-transfer', '31-membrane-flux-permeability-selectivity'],
+  buildsOn: ['15-film-model-mass-transfer', '30-membrane-fundamentals-osmosis', '31-membrane-flux-permeability-selectivity'],
   usedIn: ['33-membrane-modules-design'],
   sources: [`[${W9}, p. 28–34]`, `[${FS}, p. 10, eq. 102]`, `[${E9}, Problems 2–3]`, `[${PX2}, Q7a–c]`],
   questions: [
