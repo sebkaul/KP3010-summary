@@ -21,7 +21,7 @@ export const meta = {
     'Practice exam 1, Ex. 1d: uses a p–x diagram for the first evaporation on lowering the pressure. Covered on page 03.',
   ],
   buildsOn: ['01-separation-basics-k-selectivity'],
-  usedIn: ['03-vle-diagrams-azeotropes', '04-equilibrium-flash-distillation'],
+  usedIn: ['03-vle-diagrams-azeotropes', '04-equilibrium-flash-distillation', '08-absorption-principles-henrys-law'],
   sources: [
     `[${W1}, p. 17–31]`,
     `[${FS}, p. 1 (eq. 1–6), p. 11 (pressure conversion table)]`,
