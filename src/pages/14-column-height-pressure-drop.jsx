@@ -24,7 +24,7 @@ export const meta = {
     'Autumn 2022, Q3d: packing height for 25 mm Pall rings with 11.4 theoretical stages (HETP 0.45 m, H = 5.13 m).',
     'Autumn 2022, Q3e.3: effect of switching to 50 mm Pall rings at the same height (less CO₂ removed).',
   ],
-  buildsOn: ['06-feed-line-mccabe-thiele', '12-trays-vs-packing', '13-column-diameter-flooding'],
+  buildsOn: ['06-feed-line-mccabe-thiele', '11-kremser-minimum-absorbent-flow', '12-trays-vs-packing', '13-column-diameter-flooding'],
   usedIn: ['16-htu-ntu-packed-columns', '17-plate-murphree-efficiency'],
   sources: [
     `[${W4}, p. 28–39]`,
