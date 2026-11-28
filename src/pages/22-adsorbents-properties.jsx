@@ -329,7 +329,7 @@ export default function Page() {
             { title: 'Selectivity of N₂ over O₂.', body: '$S = 2/10 = 0.2$.', hidden: true },
             { title: 'Interpret.', body: 'The adsorbent holds **more** N₂ at saturation (capacity) but **prefers** O₂ (selectivity < 1).', hidden: true },
           ]}
-          cite={`[${PX}, Ex. 5a] (also used on page 01)`}
+          cite={<>{`[${PX}, Ex. 5a]`} (also used on <a href="#/p/01-separation-basics-k-selectivity">page 01</a>)</>}
         />
       </Section>
 
