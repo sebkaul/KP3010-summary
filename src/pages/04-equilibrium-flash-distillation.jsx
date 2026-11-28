@@ -21,7 +21,7 @@ export const meta = {
     'No practice exam has a stand-alone flash distillation question.',
   ],
   buildsOn: ['02-vapor-pressure-raoult-dalton', '03-vle-diagrams-azeotropes'],
-  usedIn: ['05-column-balances-operating-lines', '19-ternary-diagrams'],
+  usedIn: ['05-column-balances-operating-lines', '09-absorption-equilibrium-stage-mole-ratios', '19-ternary-diagrams'],
   sources: [
     `[${W1}, p. 54–73]`,
     `[${FS}, p. 1, eq. 8]`,
