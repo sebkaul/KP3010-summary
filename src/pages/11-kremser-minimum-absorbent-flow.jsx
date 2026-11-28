@@ -22,8 +22,8 @@ export const meta = {
     'Practice exam 1, Ex. 3d: theoretical stages for NH₃ absorption with Kremser (N = 2.48).',
     'Autumn 2022, Q3c: minimum water flow for 90 % CO₂ removal (L_min = 5947 kmol/h).',
   ],
-  buildsOn: ['07-nmin-rmin-limiting-conditions', '09-absorption-equilibrium-stage-mole-ratios', '10-multistage-absorption-stripping'],
-  usedIn: ['14-column-height-pressure-drop', '16-htu-ntu-packed-columns', '21-counter-current-extraction-design'],
+  buildsOn: ['07-nmin-rmin-limiting-conditions', '08-absorption-principles-henrys-law', '09-absorption-equilibrium-stage-mole-ratios', '10-multistage-absorption-stripping'],
+  usedIn: ['14-column-height-pressure-drop', '16-htu-ntu-packed-columns', '17-plate-murphree-efficiency', '20-extraction-stage-schemes', '21-counter-current-extraction-design'],
   sources: [
     `[${W3}, p. 38–49]`,
     `[${FS}, p. 2, eq. 23, 25–28]`,
@@ -38,7 +38,7 @@ export const meta = {
     { id: 'p3', kind: 'pretest', q: 'How are the absorption factor A and the stripping factor S defined?', a: '$A = L/(KG)$ and $S = KG/L$. [Week 3, p. 38]' },
     { id: 't1', q: 'Acetone absorption: $y_{in} = 0.01$, $y_{out} = 0.001$, $x_{in} = 0$, $K = 2.53$, $G = 30$, $L = 90$ mol/h. Find A and N by Kremser.', a: '$A = 90/(2.53\\cdot 30) = 1.186$, $N = 5.16$. [Week 3, p. 40]' },
     { id: 't2', q: 'VOC stripping: $x_{in} = 0.1$, $x_{out} = 0.005$, $y_{in} = 0$, $K = 1.5$, $G = L = 500$. Find S and N.', a: '$S = 1.5\\cdot 500/500 = 1.5$, $N = 4.91$. [Week 3, p. 42]' },
-    { id: 't3', q: "SO₂ absorber: $G' = 116.47$ kmol/h, $Y_{N+1} = 0.0526$, $Y_1 = 0.0050$, $K = 45.01$, pure water. Find $L'_{min}$.", a: "$X_N = 0.05/45.01 = 1.11\\cdot 10^{-3}$. $L'_{min} = 116.47\\cdot (0.0526 - 0.0050)/1.11\\cdot 10^{-3} \\approx 4994$ kmol/h. [exercise_03_solutions.pdf, Oppg. 3c]" },
+    { id: 't3', q: "SO₂ absorber: $G' = 116.47$ kmol/h, $Y_{N+1} = 0.0526$, $Y_1 = 0.0050$, $K = 45.01$, pure water. Find $L'_{min}$.", a: "The solution sets $x_N = y_{N+1}/K = 0.05/45.01 = 1.11\\cdot 10^{-3}$ (≈ $X_N$, dilute) and gets $L'_{min} = 116.47\\cdot(0.0526 - 0.0050)/1.11\\cdot 10^{-3} \\approx 4994$ kmol/h. Note that it uses the mole fraction $y_{N+1}$ where this page's formula uses $Y_{N+1}/K$. [exercise_03_solutions.pdf, Oppg. 3c]" },
     { id: 't4', q: 'CO₂ absorber: $G = 100$ kmol/h, $y_{in} = 0.12$, $y_{out} = 0.013$, $K = 66.7$, pure water. Find $L_{min}$.', a: '$L_{min} = 100\\cdot \\frac{0.12 - 0.013}{0.12/66.7} = 5947$ kmol/h. [practice exam 2 solutions.pdf, Q3c]' },
     { id: 't5', q: "Why not operate at $L'_{min}$, and what range is typical?", a: "At $L'_{min}$ the liquid outlet is at equilibrium, which needs ever more trays. Higher flows cost energy. The economic optimum is about 1.2–1.5 $L'_{min}$. [Week 3, p. 43]" },
   ],
@@ -292,7 +292,7 @@ export default function Page() {
         </Columns>
 
         <Diagram title="Operating line rotating to minimum flow (Example 7)" cite={`[${W3}, p. 44–45, 48]`}
-            caption="Fixed top point (X₀, Y₁) and fixed bottom gas level Y_N+1. Lowering L′ swings the line down until its bottom end sits on Y = 0.68X at X_N,max = 0.0331. The actual line at 1.5 L′_min is drawn from the balance (X_N ≈ 0.022); the slide prints 0.22 — see the source check under the worked example.">
+            caption="Fixed top point (X₀, Y₁) and fixed bottom gas level Y_N+1. Lowering L′ swings the line down until its bottom end sits on Y = 0.68X at X_N,max = 0.0331. The actual line at 1.5 L′_min is drawn from the balance (X_N ≈ 0.022); the slide prints 0.22 — see the source discrepancy under the worked example.">
             <Rotating />
           </Diagram>
         <Columns>
@@ -331,7 +331,7 @@ export default function Page() {
             { body: String.raw`Ratios: $X_0 = 0$, $Y_{N+1} = 0.022/0.978 = 0.0225$, $Y_1 = 0.0022/0.9978 = 0.0022$.` },
             { body: String.raw`Minimum flow: $L'_{min} = 97.8 \cdot \dfrac{0.0225 - 0.0022}{0.0225/0.68 - 0} = 60.0$ kmol/h.` },
             { body: String.raw`Design flow: $L' = 1.5\cdot 60.0 = 90.0$ kmol/h.` },
-            { body: String.raw`Outlet liquid: $X_N = X_0 + \frac{G'}{L'}(Y_{N+1} - Y_1) = 0.22$, so $x_N = 0.22/1.22 = 0.216$ and $L_N = L'/(1 - x_N) = 92.0$ kmol/h.` },
+            { body: String.raw`Outlet liquid: $X_N = X_0 + \frac{G'}{L'}(Y_{N+1} - Y_1) = 0.022$, so $x_N = 0.022/1.022 = 0.0216$ and $L_N = L'/(1 - x_N) = 92.0$ kmol/h. (The slide prints 0.22 and 0.216, which is a factor-10 typo; see the discrepancy list.)` },
             { body: String.raw`Absorption factor: $A = \dfrac{L}{KG} = \dfrac{90}{0.68\cdot 100} = 1.32$. Alternatively $A = \dfrac{L'}{KG'} = \dfrac{90}{0.68\cdot 97.8} = 1.35$.` },
             { body: String.raw`Kremser (with $A = 1.32$): $N = \dfrac{\ln\left[10(1 - \frac{1}{1.32}) + \frac{1}{1.32}\right]}{\ln 1.32} = \dfrac{\ln(3.18)}{\ln(1.32)} = 4.17$ theoretical stages.` },
           ]}
@@ -339,7 +339,7 @@ export default function Page() {
           cite={`[${W3}, p. 46–49]`}
         />
         <div className="eq-mismatch">
-          <T text={String.raw`**Source check (step 6):** the slide [Week 3, p. 48] prints $X_N = 0.22$ and $x_N = 0.216$, as the content does. But $\frac{97.8}{90}(0.0225 - 0.0022) = 0.022$, and $L_N = 90/(1 - 0.0216) = 92.0$ only fits $x_N = 0.0216$. The printed values look a factor 10 too large; they are shown unchanged above.`} />
+          <T text={String.raw`**Source discrepancy (step 6):** the slide [Week 3, p. 48] prints $X_N = 0.22$ and $x_N = 0.216$. But $\frac{97.8}{90}(0.0225 - 0.0022) = 0.022$, and $L_N = 90/(1 - 0.0216) = 92.0$ only fits $x_N = 0.0216$. Step 6 above uses the corrected values.`} />
         </div>
         <FadedExample
           title="Ammonia absorber stages by Kremser"
@@ -380,6 +380,9 @@ export default function Page() {
         </Trap>
         <Trap title="Fall-back values" cite={`[${PX2}, Q3c; ${PX}, Ex. 3e]`}>
           {'Exams give "if you couldn\'t solve a, use K = 80". Use them, because the later parts are graded on method.'}
+        </Trap>
+        <Trap title="Slide typo in Example 7 (source discrepancy)" cite={`[${W3}, p. 48]`}>
+          {String.raw`Week 3, p. 48 prints $X_N = 0.22$ and $x_N = 0.216$. The balance gives 0.022 and 0.0216, which is also the only value consistent with the slide's $L_N = 92.0$ kmol/h.`}
         </Trap>
       </Section>
     </>
