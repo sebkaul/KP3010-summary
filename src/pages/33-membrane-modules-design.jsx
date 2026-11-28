@@ -12,7 +12,7 @@ export const meta = {
   topic: 'membranes',
   examWeight: { level: 'low', note: 'Not asked on either practice exam' },
   examTasks: [],
-  buildsOn: ['31-membrane-flux-permeability-selectivity', '32-concentration-polarization'],
+  buildsOn: ['30-membrane-fundamentals-osmosis', '31-membrane-flux-permeability-selectivity', '32-concentration-polarization'],
   usedIn: [],
   sources: [`[${W9}, p. 35–43]`, `[${E9}, Problem 4 (statement only)]`],
   questions: [
