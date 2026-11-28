@@ -19,7 +19,7 @@ export const meta = {
     'Practice exam 1, Ex. 7c and Practice exam 2 (Autumn 2022), Ex. 2a.1 also use "selectivity" and "relative volatility", but with their own definitions. They\'re covered on pages 31 and 03.',
   ],
   buildsOn: [],
-  usedIn: ['03-vle-diagrams-azeotropes', '22-adsorbents-properties', '31-membrane-flux-permeability-selectivity'],
+  usedIn: ['02-vapor-pressure-raoult-dalton', '03-vle-diagrams-azeotropes', '18-lle-principles-solvent-equipment', '22-adsorbents-properties', '30-membrane-fundamentals-osmosis', '31-membrane-flux-permeability-selectivity'],
   sources: [
     `[${W1}, p. 3, 9–12, 14–16]`,
     `[${W7}, p. 6–8]`,
@@ -295,7 +295,7 @@ export default function Page() {
           {String.raw`In VLE/LLE, $K$ is a mole fraction ratio between phases [Week 1, p. 15]. In adsorption, $K$ is the isotherm constant [Week 7, p. 6]. Check which one the task means.`}
         </Trap>
         <Trap title="Naming" cite="[FormelarkKP3010.pdf, p. 1, eq. 7]">
-          {String.raw`The slides write $S_{AB}$ [Week 1, p. 15] and $\alpha_A$ [Week 7, p. 6], and the exam writes $S$ [practice_exam_solutions.pdf, Ex. 5a]. It's the same ratio-of-K idea. Don't confuse it with relative volatility $\alpha_{AB} = P_A^0/P_B^0$ (page 03).`}
+          {String.raw`The slides write $S_{AB}$ [Week 1, p. 15] and $\alpha_A$ [Week 7, p. 6], and the exam writes $S$ [practice_exam_solutions.pdf, Ex. 5a]. It's the same ratio-of-K idea. Don't confuse it with relative volatility $\alpha_{AB} = P_A^\circ/P_B^\circ$ (page 03).`}
         </Trap>
         <Trap title="Phase order" cite={`[${W1}, p. 15]`}>
           {String.raw`$K_A$ flips to $1/K_A$ if you swap which phase is "1". Keep the same convention for A and B.`}
