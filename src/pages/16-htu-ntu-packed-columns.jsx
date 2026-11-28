@@ -17,8 +17,8 @@ export const meta = {
     note: 'Not on either practice exam (both use HETP instead); exercise 5 Oppg. 3 uses it',
   },
   examTasks: ['None on either practice exam. Both use HETP × NTS for packed height (page 14).'],
-  buildsOn: ['11-kremser-minimum-absorbent-flow', '14-column-height-pressure-drop', '15-film-model-mass-transfer'],
-  usedIn: [],
+  buildsOn: ['10-multistage-absorption-stripping', '11-kremser-minimum-absorbent-flow', '14-column-height-pressure-drop', '15-film-model-mass-transfer'],
+  usedIn: ['17-plate-murphree-efficiency'],
   sources: [`[${W5}, p. 2, 13–19]`, `[${FS}, p. 5, eq. 47–51]`, `[${E5E}, Exercise 3]`, `[${E5}, Oppg. 3a–c]`],
   questions: [
     { id: 'p1', kind: 'pretest', q: 'Is the height of a transfer unit (HTU) the same as the HETP?', a: 'No. HTU ≠ HETP and NTU ≠ NTS. [Week 5, p. 14]' },
