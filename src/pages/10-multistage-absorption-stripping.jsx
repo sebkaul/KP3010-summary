@@ -22,8 +22,8 @@ export const meta = {
     'Autumn 2022, Q3d: gives the stage count (11.4) directly and asks for packing height (page 14).',
     'Practice exam 1, Ex. 3d: stage count by Kremser instead of stepping (page 11).',
   ],
-  buildsOn: ['05-column-balances-operating-lines', '09-absorption-equilibrium-stage-mole-ratios'],
-  usedIn: ['11-kremser-minimum-absorbent-flow', '16-htu-ntu-packed-columns'],
+  buildsOn: ['05-column-balances-operating-lines', '08-absorption-principles-henrys-law', '09-absorption-equilibrium-stage-mole-ratios'],
+  usedIn: ['11-kremser-minimum-absorbent-flow', '12-trays-vs-packing', '16-htu-ntu-packed-columns', '21-counter-current-extraction-design'],
   sources: [
     `[${W3}, p. 24–37]`,
     `[${FS}, p. 2, eq. 21–22, 24]`,
