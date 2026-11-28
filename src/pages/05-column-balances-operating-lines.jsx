@@ -24,7 +24,14 @@ export const meta = {
   ],
   buildsOn: ['04-equilibrium-flash-distillation'],
   usedIn: ['06-feed-line-mccabe-thiele', '07-nmin-rmin-limiting-conditions', '10-multistage-absorption-stripping'],
-  sources: [`[${W2}, p. 2–28]`],
+  sources: [
+    `[${W2}, p. 2–28]`,
+    '[FormelarkKP3010.pdf, p. 2, eq. 9–11]',
+    '[exercise_02_eng.pdf, Exercise 2–3]',
+    '[exercise_02_solutions.pdf, Oppg. 1a–d, 2a–b, 3b–c, 4c]',
+    '[practice_exam_solutions.pdf, Ex. 2d]',
+    '[practice exam 2 solutions.pdf, Q2a.2, Q2a.5]',
+  ],
   questions: [
     { id: 'p1', kind: 'pretest', q: 'Why use a column instead of one flash drum?', a: 'One flash gives limited separation. A counter-current cascade of flash stages raises purity and yield without intermediate products. [Week 2, p. 2]' },
     { id: 'p2', kind: 'pretest', q: 'The top vapour is totally condensed. How do $y_1$, $x_D$ and the reflux composition compare?', a: "They're all equal: $x_D = y_1$, and the reflux has composition $x_D$. [exercise_02_solutions.pdf, Oppg. 1b]" },
