@@ -454,6 +454,9 @@ export default function Page() {
         <Trap title="Typo in the exercise solution (source discrepancy)" cite={`[${E4}, Oppg. 1c]`}>
           {String.raw`Oppg. 1c writes $A = 0.155/2.04 = 0.76$ m². It is 0.076 m², which gives the stated $D = 0.31$ m.`}
         </Trap>
+        <Trap title="Inconsistency in exercise 4 Oppg. 2f (source discrepancy)" cite={`[${E4}, Oppg. 2f]`}>
+          The text reads a capacity parameter of 0.045 from the tray chart, but the calculation uses 0.041. Follow the chart reading you can justify and say which value you use.
+        </Trap>
       </Section>
     </>
   )
