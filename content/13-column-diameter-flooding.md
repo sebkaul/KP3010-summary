@@ -145,6 +145,7 @@ $$A = \frac{Q_V}{u_V}, \qquad D = \sqrt{\frac{4}{\pi}\cdot\frac{A}{1 - f_{DC}}}$
 - **Volumes, not moles**: the flow parameter needs $Q$ in m³/s. Convert molar or mass flows with the ideal gas law or densities. [Week 4, p. 24–25]
 - **$F_p$ units**: convert ft²/ft³ to m⁻¹ (× 3.28) before the capacity parameter. [exercise_04_solutions.pdf, Oppg. 1b]
 - **Typo in the exercise solution**: Oppg. 1c writes $A = 0.155/2.04 = 0.76$ m². It is 0.076 m², which gives the stated $D = 0.31$ m. [exercise_04_solutions.pdf, Oppg. 1c]
+- **Inconsistency in exercise 4 Oppg. 2f**: the text reads a capacity parameter of 0.045 from the tray chart, but the calculation uses 0.041. Follow the chart reading you can justify and say which value you use. [exercise_04_solutions.pdf, Oppg. 2f]
 
 ## Past exam tasks
 - Practice exam 1, Ex. 3a: what is flooding, and why is a gas velocity above flooding a problem?

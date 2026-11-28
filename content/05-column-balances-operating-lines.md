@@ -169,4 +169,8 @@ A stripper operating line passes through (0.1, 0.1) and (0.7, 1.0). The vapour f
 
 ## Sources
 - [Week 2 - Multi-stage distillation with solutions.pdf, p. 2–28]
--
+- [FormelarkKP3010.pdf, p. 2, eq. 9–11]
+- [exercise_02_eng.pdf, Exercise 2–3]
+- [exercise_02_solutions.pdf, Oppg. 1a–d, 2a–b, 3b–c, 4c]
+- [practice_exam_solutions.pdf, Ex. 2d]
+- [practice exam 2 solutions.pdf, Q2a.2, Q2a.5]

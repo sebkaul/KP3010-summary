@@ -4,8 +4,8 @@ title: Multistage absorption and stripping (McCabe–Thiele)
 topic: absorption
 exam_weight: medium
 exam_weight_note: "Practice exams give the stage count or use Kremser instead of stepping; L/G effect asked in Autumn 2022 Q3e.4"
-builds_on: [05-column-balances-operating-lines, 09-absorption-equilibrium-stage-mole-ratios]
-used_in: [11-kremser-minimum-absorbent-flow, 16-htu-ntu-packed-columns]
+builds_on: [05-column-balances-operating-lines, 08-absorption-principles-henrys-law, 09-absorption-equilibrium-stage-mole-ratios]
+used_in: [11-kremser-minimum-absorbent-flow, 12-trays-vs-packing, 16-htu-ntu-packed-columns, 21-counter-current-extraction-design]
 sources: ["Week 3 - Absorption and stripping with solutions.pdf", "FormelarkKP3010.pdf", "exercise_03.pdf", "exercise_03_solutions.pdf", "practice exam 2 solutions.pdf"]
 ---
 

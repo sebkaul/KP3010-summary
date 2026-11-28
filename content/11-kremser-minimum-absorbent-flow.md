@@ -4,8 +4,8 @@ title: Kremser equation and minimum absorbent flow
 topic: absorption
 exam_weight: high
 exam_weight_note: "Kremser stages on 1 of 2 and minimum liquid flow on 1 of 2 practice exams (Practice exam 1 Ex. 3c–d; Autumn 2022 Q3c)"
-builds_on: [07-nmin-rmin-limiting-conditions, 09-absorption-equilibrium-stage-mole-ratios, 10-multistage-absorption-stripping]
-used_in: [14-column-height-pressure-drop, 16-htu-ntu-packed-columns, 21-counter-current-extraction-design]
+builds_on: [07-nmin-rmin-limiting-conditions, 08-absorption-principles-henrys-law, 09-absorption-equilibrium-stage-mole-ratios, 10-multistage-absorption-stripping]
+used_in: [14-column-height-pressure-drop, 16-htu-ntu-packed-columns, 17-plate-murphree-efficiency, 20-extraction-stage-schemes, 21-counter-current-extraction-design]
 sources: ["Week 3 - Absorption and stripping with solutions.pdf", "FormelarkKP3010.pdf", "exercise_03.pdf", "exercise_03_solutions.pdf", "practice_exam_solutions.pdf", "practice exam 2 solutions.pdf"]
 ---
 
@@ -34,7 +34,7 @@ When the system is dilute, both the operating line and the equilibrium line are 
 - **Operating line rotating to minimum flow** · curve sketch [Week 3, p. 44–45]
   - Axes X (–), Y (–). Equilibrium line $Y = KX$. Fixed top point $(X_0, Y_1)$, and the horizontal level $Y = Y_{N+1}$ at the bottom.
   - Draw three operating lines from $(X_0, Y_1)$ with decreasing slope $L'/G'$, ending at $Y_{N+1}$. The last one ends *on* the equilibrium line at $(Y_{N+1}/K, Y_{N+1})$. Label it "$L'_{min}$: pinch, ∞ stages". An arrow along the $Y_{N+1}$ level shows $X_N$ increasing as $L'$ decreases.
-  - Numbers from Example 7: $K = 0.68$, $Y_1 = 0.0022$, $Y_{N+1} = 0.0225$, $X_{N,max} = 0.0331$. Actual line at $1.5L'_{min}$ ends at $X_N = 0.22$.
+  - Numbers from Example 7: $K = 0.68$, $Y_1 = 0.0022$, $Y_{N+1} = 0.0225$, $X_{N,max} = 0.0331$. Actual line at $1.5L'_{min}$ ends at $X_N = 0.022$.
 - **Solvent-flow trade-off** · curve sketch (qualitative, built from the slide text) [Week 3, p. 43]
   - x-axis $L'/L'_{min}$ from 1 to 3. One curve for the number of trays (falling) and one for energy duty (rising). Shade 1.2–1.5 as "economic optimum".
 - **Absorber vs stripper factors** · process diagram [Week 3, p. 38]
@@ -97,7 +97,7 @@ $G = 100$ kmol/h with 2.2 mol % ethanol, 90 % absorbed, $Y = 0.68X$, pure water.
 3. Ratios: $X_0 = 0$, $Y_{N+1} = 0.022/0.978 = 0.0225$, $Y_1 = 0.0022/0.9978 = 0.0022$.
 4. Minimum flow: $L'_{min} = 97.8 \cdot \dfrac{0.0225 - 0.0022}{0.0225/0.68 - 0} = 60.0$ kmol/h.
 5. Design flow: $L' = 1.5\cdot 60.0 = 90.0$ kmol/h.
-6. Outlet liquid: $X_N = X_0 + \frac{G'}{L'}(Y_{N+1} - Y_1) = 0.22$, so $x_N = 0.22/1.22 = 0.216$ and $L_N = L'/(1 - x_N) = 92.0$ kmol/h.
+6. Outlet liquid: $X_N = X_0 + \frac{G'}{L'}(Y_{N+1} - Y_1) = 0.022$, so $x_N = 0.022/1.022 = 0.0216$ and $L_N = L'/(1 - x_N) = 92.0$ kmol/h. (The slide prints 0.22 and 0.216, which is a factor-10 typo; see the discrepancy list.)
 7. Absorption factor: $A = \dfrac{L}{KG} = \dfrac{90}{0.68\cdot 100} = 1.32$. Alternatively $A = \dfrac{L'}{KG'} = \dfrac{90}{0.68\cdot 97.8} = 1.35$.
 8. Kremser (with $A = 1.32$): $N = \dfrac{\ln\left[10(1 - \frac{1}{1.32}) + \frac{1}{1.32}\right]}{\ln 1.32} = \dfrac{\ln(3.18)}{\ln(1.32)} = 4.17$ theoretical stages.
 
@@ -122,6 +122,7 @@ $G = 100$ kmol/h with 3 mol % NH₃ in air, outlet 0.5 mol %. Pure water $L = 50
 - **Kremser ≠ graphical exactly**: 5.16 vs 5.0 for acetone absorption, 4.91 vs 5.1 for VOC stripping. Both are accepted methods, so don't panic if they differ slightly. [Week 3, p. 30, 37, 40, 42]
 - **Design factor**: absorbers use about 1.2–1.5 $L'_{min}$ [Week 3, p. 43]. Example 7 uses 1.5. Distillation's 1.1–1.5 $R_{min}$ is a different number (page 07).
 - **Fall-back values**: exams give "if you couldn't solve a, use K = 80". Use them, because the later parts are graded on method. [practice exam 2 solutions.pdf, Q3c; practice_exam_solutions.pdf, Ex. 3e]
+- **Slide typo in Example 7**: Week 3, p. 48 prints $X_N = 0.22$ and $x_N = 0.216$. The balance gives 0.022 and 0.0216, which is also the only value consistent with the slide's $L_N = 92.0$ kmol/h. [Week 3, p. 48]
 
 ## Past exam tasks
 - Practice exam 1, Ex. 3c: conditions for using Kremser's equation.
@@ -136,7 +137,7 @@ $G = 100$ kmol/h with 3 mol % NH₃ in air, outlet 0.5 mol %. Pure water $L = 50
 **A:** $S = 1.5\cdot 500/500 = 1.5$, $N = 4.91$. [Week 3, p. 42]
 
 **Q:** SO₂ absorber: $G' = 116.47$ kmol/h, $Y_{N+1} = 0.0526$, $Y_1 = 0.0050$, $K = 45.01$, pure water. Find $L'_{min}$.
-**A:** $X_N = 0.05/45.01 = 1.11\cdot 10^{-3}$. $L'_{min} = 116.47\cdot (0.0526 - 0.0050)/1.11\cdot 10^{-3} \approx 4994$ kmol/h. [exercise_03_solutions.pdf, Oppg. 3c]
+**A:** The solution sets $x_N = y_{N+1}/K = 0.05/45.01 = 1.11\cdot 10^{-3}$ (≈ $X_N$, dilute) and gets $L'_{min} = 116.47\cdot(0.0526 - 0.0050)/1.11\cdot 10^{-3} \approx 4994$ kmol/h. Note that it uses the mole fraction $y_{N+1}$ where this page's formula uses $Y_{N+1}/K$. [exercise_03_solutions.pdf, Oppg. 3c]
 
 **Q:** CO₂ absorber: $G = 100$ kmol/h, $y_{in} = 0.12$, $y_{out} = 0.013$, $K = 66.7$, pure water. Find $L_{min}$.
 **A:** $L_{min} = 100\cdot \frac{0.12 - 0.013}{0.12/66.7} = 5947$ kmol/h. [practice exam 2 solutions.pdf, Q3c]

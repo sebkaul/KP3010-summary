@@ -4,7 +4,7 @@ title: Column height (HETP, tray spacing) and pressure drop (Ergun)
 topic: column-design
 exam_weight: medium
 exam_weight_note: "Packing/column height on 2 of 2 practice exams (Practice exam 1 Ex. 3e; Autumn 2022 Q2b, Q3d, Q3e.3); Ergun only in exercises"
-builds_on: [06-feed-line-mccabe-thiele, 12-trays-vs-packing, 13-column-diameter-flooding]
+builds_on: [06-feed-line-mccabe-thiele, 11-kremser-minimum-absorbent-flow, 12-trays-vs-packing, 13-column-diameter-flooding]
 used_in: [16-htu-ntu-packed-columns, 17-plate-murphree-efficiency]
 sources: ["Week 4 - Design of columns with solutions.pdf", "FormelarkKP3010.pdf", "exercise_04_eng.pdf", "exercise_04_solutions.pdf", "practice_exam_solutions.pdf", "practice exam 2 solutions.pdf"]
 ---

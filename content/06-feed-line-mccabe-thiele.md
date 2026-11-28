@@ -5,7 +5,7 @@ topic: distillation
 exam_weight: high
 exam_weight_note: "Feed line, feed stage, stripper flows and reboiler in Q2 on 2 of 2 practice exams (Practice exam 1 Ex. 2b, 2d–e; Autumn 2022 Q2a.3–4, Q2b)"
 builds_on: [03-vle-diagrams-azeotropes, 05-column-balances-operating-lines]
-used_in: [07-nmin-rmin-limiting-conditions, 14-column-height-pressure-drop, 17-plate-murphree-efficiency]
+used_in: [07-nmin-rmin-limiting-conditions, 12-trays-vs-packing, 14-column-height-pressure-drop, 17-plate-murphree-efficiency]
 sources: ["Week 2 - Multi-stage distillation with solutions.pdf", "FormelarkKP3010.pdf", "exercise_02_eng.pdf", "exercise_02_solutions.pdf", "practice_exam_solutions.pdf", "practice exam 2 solutions.pdf"]
 ---
 

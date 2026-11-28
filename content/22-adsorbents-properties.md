@@ -101,7 +101,7 @@ $q_{N_2} = \dfrac{100\,p_{N_2}}{1 + 2p_{N_2}}$ and $q_{O_2} = \dfrac{250\,p_{O_2
 4. **(try)** Selectivity of N₂ over O₂. → $S = 2/10 = 0.2$.
 5. **(try)** Interpret. → The adsorbent holds *more* N₂ at saturation (capacity) but *prefers* O₂ (selectivity < 1).
 
-[practice_exam_solutions.pdf, Ex. 5a] (also used on page 01)
+[practice_exam_solutions.pdf, Ex. 5a] (also used on [page 01](01-separation-basics-k-selectivity))
 
 ## Exam traps
 - **Capacity ≠ selectivity**: capacity is $q_{max}$ (binding sites per kg). Selectivity uses only the K values. [Week 7, p. 6; practice_exam_solutions.pdf, Ex. 5a]

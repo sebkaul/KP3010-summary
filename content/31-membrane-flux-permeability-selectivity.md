@@ -4,7 +4,7 @@ title: Membrane flux, permeability, permeance and selectivity
 topic: membranes
 exam_weight: high
 exam_weight_note: "Flux/thickness and selectivity calculations on 2 of 2 practice exams (Practice exam 1 Ex. 7b–c; Autumn 2022 Q7a–b, 5 of 8 pts)"
-builds_on: [30-membrane-fundamentals-osmosis]
+builds_on: [01-separation-basics-k-selectivity, 30-membrane-fundamentals-osmosis]
 used_in: [32-concentration-polarization, 33-membrane-modules-design]
 sources: ["Week 9 - Membrane filtration with solutions.pdf", "FormelarkKP3010.pdf", "exercise_09_solutions.pdf", "practice_exam_solutions.pdf", "practice exam 2 solutions.pdf"]
 ---
@@ -110,15 +110,15 @@ $$D_i = \tfrac{1}{3}\lambda_i\bar v_i, \qquad \bar v_i = \sqrt{\frac{8RT}{\pi M_
 | $d_p$ | pore diameter | m |
 | $N_{Av}$ | 6.022·10²³ | 1/mol |
 
-The formula sheet writes $\sqrt2\,\sigma_i$ in $\lambda_i$, and the slide writes $2\sigma_i$. [Week 9, p. 20, 22; FormelarkKP3010.pdf, p. 9, eq. 93–95]
+The formula sheet writes $\sqrt2\,\sigma_i$ in $\lambda_i$, and the slide writes $2\sigma_i$. [Week 9, p. 20, 22; FormelarkKP3010.pdf, p. 9, eq. 93–96]
 
 ### Selectivity
-$$\alpha_{i,j} = \frac{P_{M,i}}{P_{M,j}}; \qquad \text{porous (molecular, ideal gas): } \alpha_{i,j} = \frac{D_i}{D_j} = \sqrt{\frac{M_j}{M_i}}; \qquad \text{dense: } \alpha_{i,j} = \frac{K_iD_{im}}{K_jD_{jm}}$$
+$$\alpha_{i,j} = \frac{P_{M,i}}{P_{M,j}}; \qquad \text{porous (molecular, ideal gas): } \alpha_{i,j} = \frac{D_i}{D_j} = \sqrt{\frac{M_j}{M_i}}; \qquad \text{dense: } \alpha_{i,j} = \frac{K_iD_{im}}{K_jD_{jm}} = \frac{K_i}{K_j}\sqrt{\frac{M_j}{M_i}}$$
 | Symbol | Meaning | Unit |
 |---|---|---|
 | $\alpha_{i,j}$ | selectivity of i over j | – |
 
-[Week 9, p. 21, 24; FormelarkKP3010.pdf, p. 9, eq. 92; practice_exam_solutions.pdf, Ex. 7c]
+[Week 9, p. 21, 24; FormelarkKP3010.pdf, p. 9, eq. 92; p. 10, eq. 99; practice_exam_solutions.pdf, Ex. 7c]
 
 ### Dense membrane: partition and flux
 $$K_i = \frac{c_{i,0}}{c_{i,F}} = \frac{c_{i,\delta}}{c_{i,P}}, \qquad J_i = K_iD_{im}\frac{c_{iF} - c_{iP}}{\delta_M} = \frac{K_iD_{im}}{RT}\frac{p_{iF} - p_{iP}}{\delta_M}$$
@@ -128,7 +128,7 @@ $$K_i = \frac{c_{i,0}}{c_{i,F}} = \frac{c_{i,\delta}}{c_{i,P}}, \qquad J_i = K_i
 | $c_{i,0}, c_{i,\delta}$ | concentration inside the membrane at feed and permeate faces | mol/m³ |
 | $c_{iF}, c_{iP}$ | feed and permeate bulk concentrations | mol/m³ |
 
-No external mass-transfer resistance. [Week 9, p. 24]
+No external mass-transfer resistance. [Week 9, p. 24; FormelarkKP3010.pdf, p. 10, eq. 97–98]
 
 ### Retention and gas separation factor
 $$R_i = \frac{C_{R,i} - C_{P,i}}{C_{R,i}}, \qquad S_{i,j} = \frac{(c_i/c_j)_P}{(c_i/c_j)_R}$$
@@ -136,7 +136,7 @@ $$R_i = \frac{C_{R,i} - C_{P,i}}{C_{R,i}}, \qquad S_{i,j} = \frac{(c_i/c_j)_P}{(
 |---|---|---|
 | $C_{R,i}, C_{P,i}$ | concentration in retentate and permeate | mol/m³ |
 
-[Week 9, p. 27]
+[Week 9, p. 27; FormelarkKP3010.pdf, p. 10, eq. 100–101]
 
 ## Worked example
 **H₂ and CO fluxes through a silica-glass membrane** [Week 9, p. 18–19]

@@ -4,7 +4,7 @@ title: Single, co-, cross- and counter-current extraction stages
 topic: extraction
 exam_weight: low
 exam_weight_note: "The analytical stage formulas aren't on either practice exam (both use ternary diagrams); exercise 6 Problem 1 is built on them"
-builds_on: [18-lle-principles-solvent-equipment, 19-ternary-diagrams, 11-kremser-minimum-absorbent-flow]
+builds_on: [11-kremser-minimum-absorbent-flow, 18-lle-principles-solvent-equipment, 19-ternary-diagrams]
 used_in: [21-counter-current-extraction-design]
 sources: ["Week 6 - Liquid-liquid extraction with solutions.pdf", "FormelarkKP3010.pdf", "exercise_06_eng.pdf", "exercise_06_solutions.pdf"]
 ---

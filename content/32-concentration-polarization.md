@@ -4,7 +4,7 @@ title: Concentration polarization and boundary-layer resistance
 topic: membranes
 exam_weight: medium
 exam_weight_note: "Effect of a permeate-side boundary-layer resistance on interface concentrations and flux in Autumn 2022 Q7c (3 pts)"
-builds_on: [15-film-model-mass-transfer, 31-membrane-flux-permeability-selectivity]
+builds_on: [15-film-model-mass-transfer, 30-membrane-fundamentals-osmosis, 31-membrane-flux-permeability-selectivity]
 used_in: [33-membrane-modules-design]
 sources: ["Week 9 - Membrane filtration with solutions.pdf", "FormelarkKP3010.pdf", "exercise_09_solutions.pdf", "practice exam 2 solutions.pdf"]
 ---

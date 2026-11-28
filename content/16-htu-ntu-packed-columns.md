@@ -4,8 +4,8 @@ title: HTU/NTU — packed height from mass transfer
 topic: mass-transfer
 exam_weight: low
 exam_weight_note: "Not on either practice exam (both use HETP instead); exercise 5 Oppg. 3 uses it"
-builds_on: [11-kremser-minimum-absorbent-flow, 14-column-height-pressure-drop, 15-film-model-mass-transfer]
-used_in: []
+builds_on: [10-multistage-absorption-stripping, 11-kremser-minimum-absorbent-flow, 14-column-height-pressure-drop, 15-film-model-mass-transfer]
+used_in: [17-plate-murphree-efficiency]
 sources: ["Week 5 - Efficiency and mass transfer with solutions.pdf", "FormelarkKP3010.pdf", "exercise_05_eng.pdf", "exercise_05_solutions.pdf"]
 ---
 

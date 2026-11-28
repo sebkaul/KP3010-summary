@@ -6,7 +6,7 @@ exam_weight: high
 exam_weight_note: "Ways to create supersaturation and reading solubility curves on 2 of 2 practice exams (Practice exam 1 Ex. 6a–b; Autumn 2022 Q6.1, Q6.4)"
 builds_on: []
 used_in: [27-crystallization-mass-balance-yield, 28-supersaturation-metastable-zone, 29-nucleation-growth-crystallizers]
-sources: ["Week 8 - Crystallization and precipitation with solutions.pdf", "FormelarkKP3010.pdf", "exercise_08_eng.pdf", "practice_exam_solutions.pdf", "practice exam 2 solutions.pdf"]
+sources: ["Week 8 - Crystallization and precipitation with solutions.pdf", "FormelarkKP3010.pdf", "exercise_08_eng.pdf", "practice_exam_solutions.pdf", "practice exam 2 solutions.pdf", "Week 3 - Absorption and stripping with solutions.pdf"]
 ---
 
 ## Pretest

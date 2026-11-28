@@ -4,7 +4,7 @@ title: Design of counter-current extraction — McCabe–Thiele, Kremser and ter
 topic: extraction
 exam_weight: high
 exam_weight_note: "Minimum solvent and extract composition from the ternary diagram in Autumn 2022 Q4c (4 of 8 pts); counter-current product line in Practice exam 1 Ex. 4c"
-builds_on: [10-multistage-absorption-stripping, 11-kremser-minimum-absorbent-flow, 19-ternary-diagrams, 20-extraction-stage-schemes]
+builds_on: [07-nmin-rmin-limiting-conditions, 10-multistage-absorption-stripping, 11-kremser-minimum-absorbent-flow, 18-lle-principles-solvent-equipment, 19-ternary-diagrams, 20-extraction-stage-schemes]
 used_in: []
 sources: ["Week 6 - Liquid-liquid extraction with solutions.pdf", "FormelarkKP3010.pdf", "exercise_06_eng.pdf", "exercise_06_solutions.pdf", "practice exam 2 solutions.pdf", "practice_exam_solutions.pdf"]
 ---

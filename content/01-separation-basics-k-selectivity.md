@@ -5,8 +5,8 @@ topic: vle
 exam_weight: low
 exam_weight_note: "Selectivity sub-question on 1 of 2 practice exams (Practice exam 1, Ex. 5a); otherwise background for every topic"
 builds_on: []
-used_in: [03-vle-diagrams-azeotropes, 22-adsorbents-properties, 31-membrane-flux-permeability-selectivity]
-sources: ["Week 1 - Introduction  VLE with solutions.pdf", "Week 7 - Adsorption and ion-exchange with solutions.pdf", "practice_exam_solutions.pdf"]
+used_in: [02-vapor-pressure-raoult-dalton, 03-vle-diagrams-azeotropes, 18-lle-principles-solvent-equipment, 22-adsorbents-properties, 30-membrane-fundamentals-osmosis, 31-membrane-flux-permeability-selectivity]
+sources: ["Week 1 - Introduction  VLE with solutions.pdf", "Week 7 - Adsorption and ion-exchange with solutions.pdf", "practice_exam_solutions.pdf", "FormelarkKP3010.pdf"]
 ---
 
 ## Pretest
@@ -97,7 +97,7 @@ Langmuir isotherms: $q_{N_2} = \dfrac{100\,p_{N_2}}{1+2\,p_{N_2}}$ and $q_{O_2} 
 - **Selectivity below 1**: $S_{AB} = K_A/K_B < 1$ means B, not A, is preferred. The exam answer $S = 0.2$ for N₂ over O₂ means O₂ is preferred, even though N₂ has the larger $q_{max}$. [practice_exam_solutions.pdf, Ex. 5a; Week 1, p. 15]
 - **Capacity ≠ selectivity**: $q_{max}$ (capacity) and $K$ (affinity) are different numbers. Selectivity uses only $K$. [Week 7, p. 6; practice_exam_solutions.pdf, Ex. 5a]
 - **Same symbol, different K**: in VLE/LLE, $K$ is a mole fraction ratio between phases [Week 1, p. 15]. In adsorption, $K$ is the isotherm constant [Week 7, p. 6]. Check which one the task means.
-- **Naming**: the slides write $S_{AB}$ [Week 1, p. 15] and $\alpha_A$ [Week 7, p. 6], and the exam writes $S$ [practice_exam_solutions.pdf, Ex. 5a]. It's the same ratio-of-K idea. Don't confuse it with relative volatility $\alpha_{AB} = P_A^0/P_B^0$ (page 03). [FormelarkKP3010.pdf, p. 1, eq. 7]
+- **Naming**: the slides write $S_{AB}$ [Week 1, p. 15] and $\alpha_A$ [Week 7, p. 6], and the exam writes $S$ [practice_exam_solutions.pdf, Ex. 5a]. It's the same ratio-of-K idea. Don't confuse it with relative volatility $\alpha_{AB} = P_A^\circ/P_B^\circ$ (page 03). [FormelarkKP3010.pdf, p. 1, eq. 7]
 - **Phase order**: $K_A$ flips to $1/K_A$ if you swap which phase is "1". Keep the same convention for A and B. [Week 1, p. 15]
 
 ## Past exam tasks

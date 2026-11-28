@@ -188,6 +188,8 @@ known_discrepancies:
   - "W2 p. 31: stripper balance written −B·x_D, should be −B·x_B [page 06]"
   - "Formula sheet text extraction renders L', L'', G' as 'L0', 'L00', 'G0' (eq. 9–11, 22, 24). They are inert/section flows, not inlet flows [pages 05, 09]"
   - "Kremser A: slide uses total inlet flows L_in/(K·G_in) (A = 1.32), formula sheet uses inert L'/(K·G') (A = 1.35) [page 11]"
+  - "W3 p. 48 (Example 7): X_N = 0.22 and x_N = 0.216 printed; balance gives 0.022 and 0.0216 (consistent with L_N = 92.0 kmol/h) [page 11]"
+  - "Exercise 3 Oppg. 3c: x_N = y_{N+1}/K uses the mole fraction (0.05) where the mole-ratio formula uses Y_{N+1} (0.0526); answer 4994 kmol/h kept [page 11]"
   - "Exercise 3 Oppg. 3d: slope 47.32 and A = 1.05 used, but L'/G' = 5880/116.47 = 50.5, and its own X_N = 9.43e-4 matches 50.5. Not used as an example [page 11]"
   - "Henry van 't Hoff (K vs T) is NOT on the formula sheet; formula-sheet eq. 78 is the solid–liquid solubility version [pages 08, 26]"
   - "W4 p. 19: gas mass flow 645 kg/h used, while the example states 653.2 kg/h feed — unexplained [page 13]"
@@ -205,17 +207,9 @@ known_discrepancies:
   - "Formula sheet eq. 78 / W8 p. 10: ln x_s = (ΔH_melt/R)(1/T − 1/T_melt) as printed gives x_s > 1 for T < T_melt with ΔH_melt > 0 — sign check flagged, not corrected [page 26]"
   - "W8 p. 21 / formula sheet eq. 82: undercooling written ΔT = T − T_m (negative below T_m) [page 28]"
   - "Mean free path: slide W9 p. 20 has 2σ_i, formula sheet eq. 94 has √2·σ_i. Use the formula sheet [page 31]"
-  - "W9 p. 12 says the thermodynamic potential of pure water is 'lower'; page 30 must not restate this as 'higher' (see build_fixes) [page 30]"
+  - "W9 p. 12 says the thermodynamic potential of pure water is 'lower'; page 30 must not restate this as 'higher' (fixed in the content) [page 30]"
 
 build_fixes:
-  - page: 30-membrane-fundamentals-osmosis
-    section: "Concepts and definitions"
-    find: "- **Osmosis**: with a membrane permeable to water but not salts, pure water has the lower thermodynamic potential... the driving force is the osmotic pressure Π. At equilibrium it equals the hydrostatic pressure. Applying $P_{ext} > \\Pi_{OSM}$ reverses the process to give pure water (reverse osmosis). [Week 9, p. 12]"
-    replace: "- **Osmosis**: with a membrane permeable to water but not salts, water moves toward the salt side because the thermodynamic potential of pure water differs from that of the solution (the slide says it is lower). The driving force is the osmotic pressure Π. At equilibrium it equals the hydrostatic pressure. Applying $P_{ext} > \\Pi_{OSM}$ reverses the process to give pure water (reverse osmosis). [Week 9, p. 12]"
-  - page: 30-membrane-fundamentals-osmosis
-    section: "Mental model"
-    find: "because pure water has the higher thermodynamic potential,"
-    replace: "because of the difference in thermodynamic potential between pure water and the solution [Week 9, p. 12],"
   - page: "*"
     rule: "Any equation or statement listed in known_discrepancies must render with a small 'source discrepancy' badge linking to this list; never silently 'correct' the course material beyond build_fixes."
 ---
@@ -274,6 +268,19 @@ graph TD
   P01 --> P31
   P15 --> P32
   P26 -.-> P28
+  P01 --> P03
+  P01 --> P18
+  P01 --> P30
+  P02 --> P08
+  P03 --> P18
+  P06 --> P12
+  P10 --> P12
+  P10 --> P21
+  P11 --> P17
+  P11 --> P20
+  P16 --> P17
+  P04 --> P09
+  P10 --> P16
 ```
 
 The equilibrium-stage idea runs through the whole course. VLE (01–03) gives the equilibrium line, and flash (04) is one stage. Distillation, absorption and counter-current extraction stack stages and solve them with McCabe–Thiele or Kremser (05–11, 20–21). Column design and mass transfer then turn the number of stages into a diameter and a height (12–17). The minimum-flow "pinch" idea repeats three times: R_min (07), L_min (11) and S_min (21). The ratio-of-K selectivity idea from 01 comes back in adsorption (22–23) and membranes (31). The lever rule (04) comes back on ternary diagrams (19).

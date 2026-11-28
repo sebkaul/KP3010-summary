@@ -5,7 +5,7 @@ topic: vle
 exam_weight: medium
 exam_weight_note: "Reading pure-component vapour pressure off a diagram on 1 of 2 practice exams (Practice exam 1, Ex. 1b); the equations underpin every Q1"
 builds_on: [01-separation-basics-k-selectivity]
-used_in: [03-vle-diagrams-azeotropes, 04-equilibrium-flash-distillation]
+used_in: [03-vle-diagrams-azeotropes, 04-equilibrium-flash-distillation, 08-absorption-principles-henrys-law]
 sources: ["Week 1 - Introduction  VLE with solutions.pdf", "FormelarkKP3010.pdf", "exercise_01_eng.pdf", "exercise_01_solutions.pdf", "practice_exam_solutions.pdf"]
 ---
 

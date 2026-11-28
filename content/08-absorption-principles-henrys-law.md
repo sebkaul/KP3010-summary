@@ -5,8 +5,8 @@ topic: absorption
 exam_weight: medium
 exam_weight_note: "Henry coefficient and K, plus P/T effects, on 1 of 2 practice exams (Autumn 2022 Q3a, Q3e.1–2); Practice exam 1 gives K directly"
 builds_on: [02-vapor-pressure-raoult-dalton]
-used_in: [09-absorption-equilibrium-stage-mole-ratios, 10-multistage-absorption-stripping, 11-kremser-minimum-absorbent-flow]
-sources: ["Week 3 - Absorption and stripping with solutions.pdf", "FormelarkKP3010.pdf", "exercise_03.pdf", "exercise_03_solutions.pdf", "practice exam 2 solutions.pdf", "practice_exam_solutions.pdf"]
+used_in: [09-absorption-equilibrium-stage-mole-ratios, 10-multistage-absorption-stripping, 11-kremser-minimum-absorbent-flow, 15-film-model-mass-transfer]
+sources: ["Week 3 - Absorption and stripping with solutions.pdf", "FormelarkKP3010.pdf", "exercise_03.pdf", "exercise_03_solutions.pdf", "practice exam 2 solutions.pdf", "practice_exam_solutions.pdf", "Week 1 - Introduction  VLE with solutions.pdf"]
 ---
 
 ## Pretest

@@ -5,7 +5,7 @@ topic: flash-distillation
 exam_weight: medium
 exam_weight_note: "No dedicated flash task on the practice exams; the same balance + lever-rule math is Autumn 2022 Q1d, and the lever rule returns in the extraction questions"
 builds_on: [02-vapor-pressure-raoult-dalton, 03-vle-diagrams-azeotropes]
-used_in: [05-column-balances-operating-lines, 19-ternary-diagrams]
+used_in: [05-column-balances-operating-lines, 09-absorption-equilibrium-stage-mole-ratios, 19-ternary-diagrams]
 sources: ["Week 1 - Introduction  VLE with solutions.pdf", "FormelarkKP3010.pdf", "exercise_01_eng.pdf", "exercise_01_solutions.pdf", "practice exam 2 solutions.pdf", "practice_exam_solutions.pdf"]
 ---
 

@@ -4,8 +4,8 @@ title: VLE diagrams, relative volatility and azeotropes
 topic: vle
 exam_weight: high
 exam_weight_note: "Diagram reading is most of Q1 on 2 of 2 practice exams; relative volatility also in Autumn 2022 Q2a; azeotrope limit in Practice exam 1 Ex. 2a"
-builds_on: [02-vapor-pressure-raoult-dalton]
-used_in: [04-equilibrium-flash-distillation, 06-feed-line-mccabe-thiele, 07-nmin-rmin-limiting-conditions]
+builds_on: [01-separation-basics-k-selectivity, 02-vapor-pressure-raoult-dalton]
+used_in: [04-equilibrium-flash-distillation, 06-feed-line-mccabe-thiele, 07-nmin-rmin-limiting-conditions, 18-lle-principles-solvent-equipment]
 sources: ["Week 1 - Introduction  VLE with solutions.pdf", "FormelarkKP3010.pdf", "exercise_01_eng.pdf", "exercise_01_solutions.pdf", "practice_exam_solutions.pdf", "practice exam 2 solutions.pdf"]
 ---
 
@@ -61,33 +61,33 @@ Raoult and Dalton (page 02) give vapour composition from liquid composition. A V
 ## Equations
 
 ### Bubble point line (isothermal, ideal)
-$$P_{L\to V} = (P_A^0 - P_B^0)\, x_A + P_B^0$$
+$$P_{L\to V} = (P_A^\circ - P_B^\circ)\, x_A + P_B^\circ$$
 | Symbol | Meaning | Unit |
 |---|---|---|
 | $P_{L\to V}$ | pressure at which liquid of composition $x_A$ starts to evaporate | bar |
-| $P_A^0, P_B^0$ | pure-component vapour pressures at the fixed T | bar |
+| $P_A^\circ, P_B^\circ$ | pure-component vapour pressures at the fixed T | bar |
 | $x_A$ | liquid mole fraction of A | – |
 
 From $P_{L\to V} = p_A + p_B$ with Raoult. Ideal liquid. [Week 1, p. 34; FormelarkKP3010.pdf, p. 1, eq. 5]
 
 ### Dew point line (isothermal, ideal)
-$$P_{V\to L} = \frac{P_A^0 P_B^0}{(P_B^0 - P_A^0)\, y_A + P_A^0}$$
+$$P_{V\to L} = \frac{P_A^\circ P_B^\circ}{(P_B^\circ - P_A^\circ)\, y_A + P_A^\circ}$$
 | Symbol | Meaning | Unit |
 |---|---|---|
 | $P_{V\to L}$ | pressure at which vapour of composition $y_A$ starts to condense | bar |
 | $y_A$ | vapour mole fraction of A | – |
 
-Derivation: Dalton alone isn't enough, because $p_A$ is unknown. Use $x_A = P_{V\to L} y_A/P_A^0$ and $x_B = P_{V\to L} y_B/P_B^0$, then $x_A + x_B = 1$. [Week 1, p. 35; FormelarkKP3010.pdf, p. 1, eq. 6]
+Derivation: Dalton alone isn't enough, because $p_A$ is unknown. Use $x_A = P_{V\to L} y_A/P_A^\circ$ and $x_B = P_{V\to L} y_B/P_B^\circ$, then $x_A + x_B = 1$. [Week 1, p. 35; FormelarkKP3010.pdf, p. 1, eq. 6]
 
 ### Relative volatility (ideal)
-$$\alpha_{AB} = \frac{P_A^0}{P_B^0} = \frac{y_A/x_A}{y_B/x_B}$$
+$$\alpha_{AB} = \frac{P_A^\circ}{P_B^\circ} = \frac{y_A/x_A}{y_B/x_B}$$
 | Symbol | Meaning | Unit |
 |---|---|---|
 | $\alpha_{AB}$ | relative volatility of A to B | – |
-| $P_A^0, P_B^0$ | pure-component vapour pressures | bar |
+| $P_A^\circ, P_B^\circ$ | pure-component vapour pressures | bar |
 | $x_i, y_i$ | liquid and vapour mole fractions | – |
 
-From $x_A P_A^0 = p_A = y_A P_{tot}$. $P_{tot}$ cancels. [Week 1, p. 44–45; FormelarkKP3010.pdf, p. 1, eq. 7]
+From $x_A P_A^\circ = p_A = y_A P_{tot}$. $P_{tot}$ cancels. [Week 1, p. 44–45; FormelarkKP3010.pdf, p. 1, eq. 7]
 
 ### Equilibrium line in terms of α
 $$y_A = \frac{\alpha_{AB}\, x_A}{1 + (\alpha_{AB} - 1)\, x_A}$$

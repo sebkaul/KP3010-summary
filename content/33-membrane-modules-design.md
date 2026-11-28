@@ -4,7 +4,7 @@ title: Membrane modules and design of a membrane separation
 topic: membranes
 exam_weight: low
 exam_weight_note: "Not asked on either practice exam"
-builds_on: [31-membrane-flux-permeability-selectivity, 32-concentration-polarization]
+builds_on: [30-membrane-fundamentals-osmosis, 31-membrane-flux-permeability-selectivity, 32-concentration-polarization]
 used_in: []
 sources: ["Week 9 - Membrane filtration with solutions.pdf", "exercise_09_solutions.pdf"]
 ---
